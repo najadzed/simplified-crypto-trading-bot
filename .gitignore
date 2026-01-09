@@ -1,0 +1,4 @@
+bot_env/
+__pycache__/
+logs/
+config.py
